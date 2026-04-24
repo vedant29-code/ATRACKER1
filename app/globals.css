@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #6366f1;
+  --color-primary-600: #4f46e5;
+  --color-primary-700: #4338ca;
+  --color-primary-800: #3730a3;
+  --color-primary-900: #312e81;
+
+  --color-success-500: #22c55e;
+  --color-warning-500: #eab308;
+  --color-danger-500: #ef4444;
+
+  --color-bg-light: #f9fafb;
+  --color-bg-dark: #111827;
+  
+  --color-card-light: #ffffff;
+  --color-card-dark: #1f2937;
+}
+
+:root {
+  --background: var(--color-bg-light);
+  --foreground: #111827;
+  --card-bg: var(--color-card-light);
+  --border-color: #e5e7eb;
+}
+
+.dark {
+  --background: var(--color-bg-dark);
+  --foreground: #f9fafb;
+  --card-bg: var(--color-card-dark);
+  --border-color: #374151;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
